@@ -1,0 +1,24 @@
+{
+  "source": {
+    "is_advanced": false,
+    "org": "nationwide-dev",
+    "workspace": "julia.fung_instabase.com",
+    "project_id": "e4bf4273-6547-4abb-b40b-61b6dacab34a",
+    "app_id": "019ce811-1cab-745e-b8a3-6220d4824bef",
+    "app_details": {
+      "name": "Claims Main Combined App as of 0313",
+      "version": "0.0.1",
+      "description": "",
+      "release_notes": "Claims migration performed on 2026-03-17"
+    }
+  },
+  "target": {
+    "org": "nationwide",
+    "workspace": "julia.fung_instabase.com"
+  },
+  "settings": {
+    "rebuild": true
+  },
+  "regression": {},
+  "release_notes": "Claims migration performed on 2026-03-17"
+}
